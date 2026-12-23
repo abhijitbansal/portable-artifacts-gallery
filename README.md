@@ -5,7 +5,7 @@ diagrams, dashboards, 3D scenes and web product demos, each next to the JSON spe
 
 **[Browse the gallery](https://abhijitbansal.github.io/portable-artifacts/gallery.html)**
 
-This repository holds only the files, so that installing the skills does not download 200 MB of video. To make your own,
+This repository holds only the files, so that the main repository stays small enough for the Claude plugin directory. To make your own,
 install from [the main repository](https://github.com/abhijitbansal/portable-artifacts#install). Issues and pull requests
 belong there too.
 

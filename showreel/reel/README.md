@@ -44,7 +44,7 @@ From this folder, with make-motion's npm packages and its voice package installe
 ```
 node <skill>/scripts/make.mjs chapters/00-poster-intro.json --json --out out/00-poster-intro.mp4
 … one per chapter, one at a time …
-node join.mjs --out video.mp4 --loop ../../../../../media/reel-loop.mp4 --loop-from 0 --loop-seconds 24 \
+node join.mjs --out video.mp4 --loop <portable-artifacts>/docs/media/reel-loop.mp4 --loop-from 0 --loop-seconds 24 \
   --poster poster.jpg --poster-at 0.9 out/00-poster-intro.mp4 out/01-desk.mp4 … out/08-keynote-close.mp4
 ```
 

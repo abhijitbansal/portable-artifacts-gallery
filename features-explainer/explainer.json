@@ -82,7 +82,7 @@
       "label": "B: how",
       "items": [
         { "title": "Generate agent files", "text": "`bin/agents.mjs` writes an artifact-builder agent: Haiku 5.5 with GPT-5.4 nano as fallback on Copilot, `gpt-6-luna` on Codex, low effort." },
-        { "title": "Install them", "text": "`bin/install.mjs` writes the files to the user-level agent folders; `--project` and `--agents-only` narrow it. After `npx skills add`, `doctor.mjs --fix builder_agent` writes the same files." },
+        { "title": "Install them", "text": "`tools/install.mjs` writes the files to the user-level agent folders; `--project` and `--agents-only` narrow it. After `npx skills add`, `doctor.mjs --fix builder_agent` writes the same files." },
         { "title": "Tell the skill to hand off", "text": "All five SKILL.md files carry a Cheaper model block with a loop guard so the sub-agent does not delegate again." },
         { "title": "Measure it", "text": "`eval/run-eval.mjs --agent` ran 9 smoke runs and the 10-prompt motion gate. Copilot logs confirmed Haiku in every run." }
       ],
@@ -93,7 +93,7 @@
             "text": "`bin/agents.mjs` writes an artifact-builder agent. On Copilot it uses Haiku 5.5, with GPT-5.4 nano as fallback. On Codex it uses `gpt-6-luna`. Effort is low for both."
           },
           {
-            "text": "`bin/install.mjs` writes the files to the user-level agent folders. `--project` and `--agents-only` narrow that. After `npx skills add`, `doctor.mjs --fix builder_agent` writes the same files."
+            "text": "`tools/install.mjs` writes the files to the user-level agent folders. `--project` and `--agents-only` narrow that. After `npx skills add`, `doctor.mjs --fix builder_agent` writes the same files."
           },
           {
             "text": "All five SKILL.md files have a Cheaper model block. The block has a loop guard. The guard stops the sub-agent from delegating again."
